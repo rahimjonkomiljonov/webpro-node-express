@@ -1,0 +1,5 @@
+{
+  "course": "Web Programming",
+  "code": "K0126_002",
+  "topics": ["Node.js", "http", "fs", "dotenv"]
+}
