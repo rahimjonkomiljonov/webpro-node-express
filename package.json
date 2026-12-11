@@ -1,0 +1,19 @@
+{
+  "name": "webpro-node-express",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Web Programming K0126_002: Node.js and Express lab, challenges and exercises",
+  "type": "commonjs",
+  "scripts": {
+    "lab": "cd node-lab && node server.js",
+    "grades": "cd grades && node grades.js",
+    "courses": "node courses-api/server.js",
+    "items": "node mini-api/server.js",
+    "test": "node --test"
+  },
+  "dependencies": {
+    "cors": "^2.8.6",
+    "dotenv": "^17.2.0",
+    "express": "^5.3.0"
+  }
+}
